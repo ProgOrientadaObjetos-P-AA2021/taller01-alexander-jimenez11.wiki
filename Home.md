@@ -4,10 +4,9 @@
 
 # Universidad Técnica Particular de Loja
  **Nombre:** Gilmar Alexander Jiménez Medina
-** Fecha:** 08/04/2021
-** Aula:** “A”
-** Prof:** Ing. Rene Rolando Elizalde Solano
-** Tema:** 
+ **Fecha:** 08/04/2021
+ **Aula:** “A”
+ **Prof:** Ing. Rene Rolando Elizalde Solano
+ **Tema:** 
 ## TIPOS DE DIAGRAMA UML
--> TIPOS DE DIAGRAMA <-
-## Diagramas estructurales
+### Diagramas estructurales
