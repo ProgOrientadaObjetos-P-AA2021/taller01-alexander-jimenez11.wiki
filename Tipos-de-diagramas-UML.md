@@ -42,5 +42,7 @@ Muestra los paquetes y las relaciones entre los paquetes.
 
 <img src="http://manuel.cillero.es/wp-content/uploads/2013/11/paquetes.png"  width="250">
 
+#### _6. Diagrama de perfiles:_
+Diagrama UML auxiliar que permite definir estereotipos personalizados, valores etiquetados y restricciones como un mecanismo de extensión ligero al estándar UML. Los perfiles permiten adaptar el metamodelo UML para diferentes plataformas o dominios.
 
-
+<img src="https://www.ediciones-eni.com/Open/download/351d5068-e3be-45af-b710-1f69c6199c0d/images/N11RI18.png"  width="250">
