@@ -66,3 +66,7 @@ Describe un conjunto de acciones (casos de uso) que algunos sistemas o sistemas 
 
 #### _3. Diagrama de máquina de estados:_
 Se utiliza para modelar el comportamiento discreto a través de transiciones de estados finitos. Además de expresar el comportamiento de una parte del sistema, las máquinas de estado también se pueden usar para expresar el protocolo de uso de parte de un sistema.
+
+<img src="http://www.sparxsystems.com/images/screenshots/uml2_tutorial/sm01.GIF"  width="250">
+
+#### _4. Diagrama de máquina de estados:_
