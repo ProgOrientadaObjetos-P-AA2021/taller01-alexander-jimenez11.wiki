@@ -51,3 +51,10 @@ Diagrama UML auxiliar que permite definir estereotipos personalizados, valores e
 Muestra la estructura interna (incluidas las partes y los conectores) de un clasificador estructurado.
 
 <img src="https://www.abiztar.com.mx/articulos/imagenes/024.gif"  width="250">
+
+### Diagramas de comportamiento
+A diferencia de los diagramas estructurales, muestran como se comporta un sistema de información de forma dinámica. Es decir, describe los cambios que sufre un sistema a través del tiempo cuando está en ejecución. Hay un total de siete diagramas de comportamiento, clasificados de la siguiente forma:
+#### _1. Diagrama de actividades:_
+Muestra la secuencia y las condiciones para coordinar los comportamientos de nivel inferior, en lugar de los clasificadores que poseen esos comportamientos. Estos son comúnmente llamados modelos de flujo de control y flujo de objetos.
+
+<img src="http://www.sparxsystems.com/images/screenshots/uml2_tutorial/ad03.GIF"  width="250">
