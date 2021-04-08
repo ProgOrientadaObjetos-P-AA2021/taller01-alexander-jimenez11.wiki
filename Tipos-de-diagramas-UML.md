@@ -46,3 +46,8 @@ Muestra los paquetes y las relaciones entre los paquetes.
 Diagrama UML auxiliar que permite definir estereotipos personalizados, valores etiquetados y restricciones como un mecanismo de extensión ligero al estándar UML. Los perfiles permiten adaptar el metamodelo UML para diferentes plataformas o dominios.
 
 <img src="https://www.ediciones-eni.com/Open/download/351d5068-e3be-45af-b710-1f69c6199c0d/images/N11RI18.png"  width="250">
+
+#### _7. Diagrama de estructura compuesta:_
+Muestra la estructura interna (incluidas las partes y los conectores) de un clasificador estructurado.
+
+<img src="https://www.abiztar.com.mx/articulos/imagenes/024.gif"  width="250">
