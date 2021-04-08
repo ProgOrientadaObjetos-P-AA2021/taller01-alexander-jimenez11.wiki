@@ -58,3 +58,11 @@ A diferencia de los diagramas estructurales, muestran como se comporta un sistem
 Muestra la secuencia y las condiciones para coordinar los comportamientos de nivel inferior, en lugar de los clasificadores que poseen esos comportamientos. Estos son comúnmente llamados modelos de flujo de control y flujo de objetos.
 
 <img src="http://www.sparxsystems.com/images/screenshots/uml2_tutorial/ad03.GIF"  width="250">
+
+#### _2. Diagrama de casos de uso:_
+Describe un conjunto de acciones (casos de uso) que algunos sistemas o sistemas (sujetos) deben o pueden realizar en colaboración con uno o más usuarios externos del sistema (actores) para proporcionar algunos resultados observables y valiosos a los actores u otros interesados ​​del sistema(s).
+
+<img src="https://ingsotfwarekarlacevallos.files.wordpress.com/2015/07/esta.png"  width="250">
+
+#### _3. Diagrama de máquina de estados:_
+Se utiliza para modelar el comportamiento discreto a través de transiciones de estados finitos. Además de expresar el comportamiento de una parte del sistema, las máquinas de estado también se pueden usar para expresar el protocolo de uso de parte de un sistema.
