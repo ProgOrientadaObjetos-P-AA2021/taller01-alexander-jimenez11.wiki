@@ -69,7 +69,7 @@ Se utiliza para modelar el comportamiento discreto a través de transiciones de 
 
 <img src="http://www.sparxsystems.com/images/screenshots/uml2_tutorial/sm01.GIF"  width="250">
 
-### * Diagramas de interacción
+### * > Diagramas de interacción
 Es un subconjunto de los diagramas de comportamiento. Comprende los siguientes diagramas:
 #### _1. Diagrama de secuencia:_
 Es el tipo más común de diagramas de interacción y se centra en el intercambio de mensajes entre líneas de vida (objetos).
