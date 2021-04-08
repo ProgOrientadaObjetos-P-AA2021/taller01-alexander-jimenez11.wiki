@@ -69,4 +69,11 @@ Se utiliza para modelar el comportamiento discreto a través de transiciones de 
 
 <img src="http://www.sparxsystems.com/images/screenshots/uml2_tutorial/sm01.GIF"  width="250">
 
-#### _4. Diagrama de máquina de estados:_
+### Diagramas de interacción
+Es un subconjunto de los diagramas de comportamiento. Comprende los siguientes diagramas:
+#### _1. Diagrama de secuencia:_
+Es el tipo más común de diagramas de interacción y se centra en el intercambio de mensajes entre líneas de vida (objetos).
+
+<img src="https://ingsotfwarekarlacevallos.files.wordpress.com/2015/07/81.png?w=640"  width="250">
+
+#### _1. Diagrama de secuencia:_
