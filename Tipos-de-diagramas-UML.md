@@ -24,3 +24,5 @@ Muestra la estructura del sistema, subsistema o componente utilizando clases con
 
 #### _2. Diagramas de componentes:_
 Muestra componentes y dependencias entre ellos. Este tipo de diagramas se utiliza para el desarrollo basado en componentes (CDB), para describir sistemas con arquitectura orientada a servicios (SOA).
+
+<img src="https://diagramasuml.com/wp-content/uploads/2018/08/comp9.png"  width="250">
