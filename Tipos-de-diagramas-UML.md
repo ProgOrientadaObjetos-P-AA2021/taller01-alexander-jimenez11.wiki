@@ -31,3 +31,8 @@ Muestra componentes y dependencias entre ellos. Este tipo de diagramas se utiliz
 Muestra la arquitectura del sistema como despliegue (distribución) de artefactos de software.
 
 <img src="https://diagramasuml.com/wp-content/uploads/2018/11/despliegue-1.png"  width="250">
+
+#### _3. Diagrama de objetos:_
+Un gráfico de instancias, incluyendo objetos y valores de datos. Un diagrama de objeto estático es una instancia de un diagrama de clase; muestra una instantánea del estado detallado de un sistema en un punto en el tiempo.
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/17/Object_diagram.png"  width="250">
