@@ -90,3 +90,6 @@ Se centran en las condiciones que cambian dentro y entre las líneas de vida a l
 Los diagramas global de interacciones brindan una descripción general del flujo de control donde los nodos del flujo son interacciones o usos de interacción.
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Iau-diagramm-1.png/220px-Iau-diagramm-1.png"  width="250">
+
+### Bibliografía
+[https://diagramasuml.com/](https://diagramasuml.com/) 
