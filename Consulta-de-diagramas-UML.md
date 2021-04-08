@@ -15,3 +15,4 @@
 
 ## TIPOS DE DIAGRAMA UML
 ### Diagramas estructurales
+Los diagramas estructurales muestran la estructura estática del sistema y sus partes en diferentes niveles de abstracción. Existen un total de siete tipos de diagramas de estructura:
