@@ -32,7 +32,15 @@ Muestra la arquitectura del sistema como despliegue (distribución) de artefacto
 
 <img src="https://diagramasuml.com/wp-content/uploads/2018/11/despliegue-1.png"  width="250">
 
-#### _3. Diagrama de objetos:_
+#### _4. Diagrama de objetos:_
 Un gráfico de instancias, incluyendo objetos y valores de datos. Un diagrama de objeto estático es una instancia de un diagrama de clase; muestra una instantánea del estado detallado de un sistema en un punto en el tiempo.
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/1/17/Object_diagram.png"  width="250">
+
+#### _5. Diagrama de paquetes:_
+Muestra los paquetes y las relaciones entre los paquetes.
+
+<img src="https://sites.google.com/site/201508adasmendivilangel/_/rsrc/1472847791925/unidad-2-modelos-de-clases-y-objetos/2-2-diagramas-de-objetos/Diagrama%20de%20Objetos%20UML%20Taquilla.jpg"  width="250">
+
+
+
