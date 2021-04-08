@@ -15,7 +15,7 @@
  **Tema:** 
 
 ## TIPOS DE DIAGRAMA UML
-### Diagramas estructurales
+### * Diagramas estructurales
 Los diagramas estructurales muestran la estructura estática del sistema y sus partes en diferentes niveles de abstracción. Existen un total de siete tipos de diagramas de estructura:
 #### _1. Diagrama de clases:_ 
 Muestra la estructura del sistema, subsistema o componente utilizando clases con sus características, restricciones y relaciones: asociaciones, generalizaciones, dependencias, etc.
@@ -52,7 +52,7 @@ Muestra la estructura interna (incluidas las partes y los conectores) de un clas
 
 <img src="https://www.abiztar.com.mx/articulos/imagenes/024.gif"  width="250">
 
-### Diagramas de comportamiento
+### * Diagramas de comportamiento
 A diferencia de los diagramas estructurales, muestran como se comporta un sistema de información de forma dinámica. Es decir, describe los cambios que sufre un sistema a través del tiempo cuando está en ejecución. Hay un total de siete diagramas de comportamiento, clasificados de la siguiente forma:
 #### _1. Diagrama de actividades:_
 Muestra la secuencia y las condiciones para coordinar los comportamientos de nivel inferior, en lugar de los clasificadores que poseen esos comportamientos. Estos son comúnmente llamados modelos de flujo de control y flujo de objetos.
@@ -69,11 +69,24 @@ Se utiliza para modelar el comportamiento discreto a través de transiciones de 
 
 <img src="http://www.sparxsystems.com/images/screenshots/uml2_tutorial/sm01.GIF"  width="250">
 
-### * > Diagramas de interacción
+### * Diagramas de interacción
 Es un subconjunto de los diagramas de comportamiento. Comprende los siguientes diagramas:
 #### _1. Diagrama de secuencia:_
 Es el tipo más común de diagramas de interacción y se centra en el intercambio de mensajes entre líneas de vida (objetos).
 
 <img src="https://ingsotfwarekarlacevallos.files.wordpress.com/2015/07/81.png?w=640"  width="250">
 
-#### _1. Diagrama de secuencia:_
+#### _2. Diagrama de comunicación:_
+Se enfoca en la interacción entre líneas de vida donde la arquitectura de la estructura interna y cómo esto se corresponde con el paso del mensaje es fundamental. La secuencia de mensajes se da a través de una numeración.
+
+<img src="http://www.sparxsystems.com/images/screenshots/uml2_tutorial/com02.GIF"  width="250">
+
+#### _3. Diagrama de tiempos:_
+Se centran en las condiciones que cambian dentro y entre las líneas de vida a lo largo de un eje de tiempo lineal.
+
+<img src="http://www.sparxsystems.com/images/screenshots/uml2_tutorial/td01.GIF"  width="250">
+
+#### _4. Diagrama global de interacciones:_
+Los diagramas global de interacciones brindan una descripción general del flujo de control donde los nodos del flujo son interacciones o usos de interacción.
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Iau-diagramm-1.png/220px-Iau-diagramm-1.png"  width="250">
